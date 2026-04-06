@@ -1,0 +1,4 @@
+torch>=2.1.0
+triton>=2.1.0        # optional but recommended — Triton KV pack/unpack kernels
+transformers>=4.36.0 # for examples and benchmarks
+accelerate>=0.25.0   # for multi-GPU model loading
